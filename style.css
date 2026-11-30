@@ -1,0 +1,1253 @@
+body {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+header {
+    background-color: wheat;
+    padding: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav a {
+    font-family: "Trebuchet MS", sans-serif;
+    font-size: 16px;
+    text-decoration: none;
+    color: #2f3a3d;
+    margin-left: 20px;
+}
+.logo {
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    font-size: 24px;
+    font-weight: bold;
+    color: #4a7c59;
+    text-decoration: none;
+    align-items: center;
+    gap: 8px;
+}
+html {
+   overscroll-behavior: none;
+}
+.hero {
+    position: relative;
+    width: 100%;
+    min-height: calc(100vh - 70px);
+    background-image: url(Images/fresh-produces.png);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: none;
+}
+.hero-content {
+    position: relative;
+    z-index: 1;
+    text-align: left;
+    color: whitesmoke;
+    max-width: 800px;
+}
+.hero-content h3 {
+    font-family: Georgia, serif;
+    font-size: 22px;
+    color: aqua;
+    font-weight: bold;
+}
+.hero-content h1 {
+    font-size: 56px;
+    margin-bottom: 20;
+}
+.hero-motto {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow';
+    font-size: 30px;
+    color: gold;
+    margin-bottom: 20px;
+}
+.hero-content a {
+    display: inline-block;
+    background-color: #4a7c59;
+    color: white;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+.about {
+    background-color: #f8f5f8;
+    color: #333333;
+    padding: 60px 8%;
+}
+.about h1 {
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    font-size: 36px;
+    color: #4a7c59;
+    margin-bottom: 30px;
+}
+.about h2 {
+    font-family: "Trebuchet MS", sans-serif;
+    font-size: 24px;
+    color: darkred;
+    margin-bottom: 15px;
+}
+.about p {
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    line-height: 1.7;
+    color: lightsalmon;
+    max-width: 650px;
+}
+.value-card {
+    background-color: beige;
+    padding: 15px 20px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+}
+.about-columns {
+    display: flex;
+    justify-content: space-between;
+    gap: 60px;
+    align-items: flex-start;
+}
+.about-columns {
+    display: flex;
+    justify-content: space-between;
+    gap: 60px;
+    align-items: flex-start;
+}
+.about-invitation {
+text-align: center;
+margin-top: 60px;
+padding: 30px;
+background-color: khaki;
+border-radius: 12px;
+}
+.about-invitation p {
+    max-width: none;
+    width: 100%;
+    margin: 0;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    font-size: 28px;
+    font-weight: bold;
+    color: fuchsia;
+}
+.about {
+    background-color: #f7f4ec;
+    color: #333333;
+    padding: 60px 8%;
+}
+.values {
+    flex: 1;
+    background-color: #ffffff;
+    padding: 25px;
+    border: 1px solid #d8d2c4;
+    border-radius: 12px;
+}
+
+
+
+/* GREEN HERB VALLEY FOOTER */
+
+.site-footer {
+    width: 100%;
+    box-sizing: border-box;
+    background: #17372A;
+    color: #ffffff;
+    padding: 17px 25px;
+
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Left: Brand */
+
+.footer-brand {
+    text-align: left;
+}
+
+.footer-brand h3 {
+    font-size: 16px;
+    letter-spacing: 0.5px;
+    margin: 0;
+    color: #ffffff;
+}
+
+/* Middle: Social Media */
+
+.footer-middle {
+    text-align: center;
+}
+
+.footer-socials {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 22px;
+    margin-bottom: 12px;
+}
+
+.footer-socials a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.footer-socials a:hover {
+    color: #a9d58c;
+}
+
+.copyright {
+    font-size: 12px;
+    color: #d5ded6;
+    margin: 0;
+}
+
+/* Right: Registration Number */
+
+.footer-registration {
+    text-align: right;
+}
+
+.footer-registration p {
+    font-size: 12px;
+    font-weight: 800;
+    margin: 0;
+    color: #ffffff;
+}
+
+/* Mobile Layout */
+
+@media screen and (max-width: 650px) {
+
+    .site-footer {
+        grid-template-columns: 1fr;
+        gap: 14px;
+        padding: 20px 12px;
+    }
+
+    .footer-brand,
+    .footer-middle,
+    .footer-registration {
+        text-align: center;
+    }
+
+    .footer-socials {
+        gap: 15px;
+    }
+
+}
+
+
+/* =====================================
+   GREEN HERB VALLEY - CONTACT US PAGE
+===================================== */
+
+.contact-page {
+    background: #f8f7ed;
+    padding-bottom: 45px;
+    color: #183f24;
+}
+
+/* Contact Heading */
+
+.contact-heading {
+    text-align: center;
+    padding: 35px 20px;
+    background: #e8efd9;
+}
+
+.contact-heading h1 {
+    font-size: 38px;
+    color: #174d25;
+    margin-bottom: 8px;
+}
+
+.contact-heading p {
+    font-size: 18px;
+    font-style: italic;
+    color: #55734d;
+}
+
+/* Main Contact Container */
+
+.contact-container {
+    max-width: 1150px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+.contact-form-card {
+    background: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 5px 18px rgba(25, 65, 35, 0.12);
+    overflow: hidden;
+}
+
+.contact-form-heading {
+    background: #185323;
+    color: white;
+    padding: 20px 28px;
+}
+
+.contact-form-heading h2 {
+    font-size: 27px;
+    margin-bottom: 8px;
+}
+
+.contact-form-heading p {
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* Form Two-Column Layout */
+
+.contact-form-layout {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 35px;
+    padding: 30px;
+}
+
+.contact-personal-details {
+    padding-right: 25px;
+    border-right: 1px solid #d5dfce;
+}
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    font-size: 16px;
+    margin-bottom: 9px;
+    color: #214d2a;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #c6d1c0;
+    border-radius: 7px;
+    font-size: 15px;
+    font-family: inherit;
+    background: #fff;
+    color: #263b29;
+    box-sizing: border-box;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #32743b;
+    box-shadow: 0 0 5px rgba(50, 116, 59, 0.2);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+/* Contact Buttons */
+
+.contact-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 15px;
+}
+
+.contact-buttons button {
+    padding: 12px 25px;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.contact-submit {
+    background: #185323;
+    color: white;
+    border: 2px solid #185323;
+}
+
+.contact-submit:hover {
+    background: #276d35;
+}
+
+.contact-reset {
+    background: white;
+    color: #185323;
+    border: 2px solid #185323;
+}
+
+.contact-reset:hover {
+    background: #eaf2e5;
+}
+
+/* Form Questions */
+
+.contact-questions {
+    padding: 12px 5px;
+}
+
+.question-group {
+    margin-bottom: 40px;
+}
+
+.question-group p {
+    font-size: 19px;
+    font-weight: 600;
+    color: #185323;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.question-group label {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    margin-right: 22px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.question-group input {
+    accent-color: #185323;
+    width: 17px;
+    height: 17px;
+}
+
+.feedback-note {
+    margin-top: 45px;
+    text-align: center;
+    font-size: 19px;
+    font-style: italic;
+    font-weight: 600;
+    color: #477344;
+}
+
+/* Form Feedback Message */
+
+.form-message {
+    margin-top: 15px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.form-message.success {
+    color: #207238;
+}
+
+.form-message.error {
+    color: #b3261e;
+}
+
+/* =====================================
+   CONTACT INFORMATION SECTION
+===================================== */
+
+.contact-information {
+    max-width: 1100px;
+    margin: 45px auto 20px;
+    padding: 35px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 30px;
+    background: #e8efd9;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(25, 65, 35, 0.09);
+}
+
+.contact-info-text h2 {
+    color: #185323;
+    font-size: 28px;
+    margin-bottom: 18px;
+}
+
+.contact-info-text p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #405b40;
+}
+
+.contact-info-text h3 {
+    color: #185323;
+    font-size: 21px;
+    margin-top: 25px;
+}
+
+.contact-call-note {
+    font-style: italic;
+}
+
+/* =====================================
+   ANIMATED OFFICE TELEPHONE
+===================================== */
+
+.telephone-area {
+    position: relative;
+    min-height: 250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Telephone Base */
+
+.office-phone {
+    position: relative;
+    width: 220px;
+    height: 145px;
+    animation: phone-ring 0.35s infinite;
+    transform-origin: center bottom;
+}
+
+/* Shaking Telephone */
+
+@keyframes phone-ring {
+    0%   { transform: rotate(0deg); }
+    20%  { transform: rotate(-3deg); }
+    40%  { transform: rotate(3deg); }
+    60%  { transform: rotate(-3deg); }
+    80%  { transform: rotate(3deg); }
+    100% { transform: rotate(0deg); }
+}
+
+/* Telephone Base Shape */
+
+.phone-base {
+    position: absolute;
+    bottom: 0;
+    left: 15px;
+    width: 190px;
+    height: 105px;
+    background: linear-gradient(145deg, #343a35, #101713);
+    border: 4px solid #69716a;
+    border-radius: 18px 18px 27px 27px;
+    box-shadow: 0 12px 15px rgba(0, 0, 0, 0.25);
+}
+
+/* Telephone Screen */
+
+.phone-screen {
+    width: 75px;
+    height: 23px;
+    margin: 13px auto 8px;
+    background: #c8e5a7;
+    border: 3px solid #87967e;
+    border-radius: 4px;
+    text-align: center;
+    color: #1b4222;
+    font-size: 9px;
+    font-weight: bold;
+    padding-top: 5px;
+    box-sizing: border-box;
+}
+
+/* Telephone Keypad */
+
+.phone-keypad {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 5px;
+    width: 125px;
+    margin: auto;
+}
+
+.phone-keypad span {
+    background: #e2e5df;
+    color: #1a2a1e;
+    text-align: center;
+    font-size: 10px;
+    font-weight: bold;
+    border-radius: 50%;
+    padding: 3px 0;
+    box-shadow: 0 2px 2px #000;
+}
+
+/* Telephone Handset */
+
+.phone-handset {
+    position: absolute;
+    z-index: 3;
+    top: -13px;
+    left: 12px;
+    width: 196px;
+    height: 34px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transform-origin: center center;
+    animation: handset-ring 0.35s infinite;
+}
+
+@keyframes handset-ring {
+    0%   { transform: rotate(0deg) translateY(0); }
+    25%  { transform: rotate(-5deg) translateY(-3px); }
+    50%  { transform: rotate(5deg) translateY(2px); }
+    75%  { transform: rotate(-5deg) translateY(-3px); }
+    100% { transform: rotate(0deg) translateY(0); }
+}
+
+.handset-ear,
+.handset-mouth {
+    width: 48px;
+    height: 38px;
+    background: linear-gradient(145deg, #555d56, #151a16);
+    border: 3px solid #858d85;
+    border-radius: 15px;
+    box-shadow: 0 4px 7px rgba(0, 0, 0, 0.3);
+}
+
+.handset-middle {
+    width: 112px;
+    height: 18px;
+    background: #303832;
+    border-radius: 8px;
+}
+
+/* Telephone Cord */
+
+.phone-cord {
+    position: absolute;
+    bottom: -25px;
+    left: -4px;
+    width: 30px;
+    height: 35px;
+    border-left: 3px dotted #333b34;
+    border-bottom: 3px dotted #333b34;
+    border-radius: 50%;
+}
+
+/* Ringing Lines */
+
+.ring-lines {
+    position: absolute;
+    top: 30px;
+    right: 15%;
+    display: flex;
+    gap: 7px;
+}
+
+.ring-lines span {
+    width: 4px;
+    height: 24px;
+    background: #d99b19;
+    border-radius: 5px;
+    animation: ring-pulse 0.5s infinite alternate;
+}
+
+.ring-lines span:nth-child(2) {
+    animation-delay: 0.15s;
+}
+
+.ring-lines span:nth-child(3) {
+    animation-delay: 0.3s;
+}
+
+@keyframes ring-pulse {
+    from {
+        opacity: 0.3;
+        transform: scaleY(0.5) rotate(20deg);
+    }
+    to {
+        opacity: 1;
+        transform: scaleY(1.2) rotate(20deg);
+    }
+}
+
+.ringing-caption {
+    margin-top: 45px;
+    font-weight: 600;
+    font-style: italic;
+    color: #185323;
+    font-size: 16px;
+}
+
+/* =====================================
+   MOBILE RESPONSIVENESS
+===================================== */
+
+@media screen and (max-width: 768px) {
+
+    .contact-heading h1 {
+        font-size: 30px;
+    }
+
+    .contact-form-layout {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding: 22px;
+    }
+
+    .contact-personal-details {
+        padding-right: 0;
+        border-right: none;
+        border-bottom: 1px solid #d5dfce;
+        padding-bottom: 25px;
+    }
+
+    .contact-questions {
+        padding: 10px 0;
+    }
+
+    .question-group {
+        margin-bottom: 25px;
+    }
+
+    .contact-information {
+        grid-template-columns: 1fr;
+        margin: 30px 15px;
+        padding: 25px 18px;
+        text-align: center;
+    }
+
+    .telephone-area {
+        min-height: 230px;
+    }
+
+    .ring-lines {
+        right: 18%;
+    }
+
+    .contact-buttons button {
+        flex: 1;
+    }
+}
+
+@media screen and (max-width: 400px) {
+
+    .contact-form-layout {
+        padding: 17px;
+    }
+
+    .contact-form-heading {
+        padding: 18px;
+    }
+
+    .contact-form-heading h2 {
+        font-size: 23px;
+    }
+
+    .contact-buttons {
+        flex-direction: column;
+    }
+
+    .contact-buttons button {
+        width: 100%;
+    }
+
+}
+
+
+
+.products {
+    background-color: lemonchiffon;
+    min-height: calc(100vh - 80px);
+    padding: 60px 8%;
+}
+.products h1 {
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    font-size: 40px;
+    color: darkgreen;
+    margin-bottom: 40px;
+    text-align: center;
+}
+.products h2 {
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    font-size: 26px;
+    color: red;
+    margin-bottom: 20px;
+}
+.product-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    margin-bottom: 45px;
+}
+.product-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+}
+.product-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+.product-card h3 {
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    font-size: 20px;
+    color: #2f3a3d;
+    margin-top: 15px;
+}
+.product-card p {
+    font-size: 16px;
+    font-weight: bold;
+    color: #5a4;
+    margin: 8px 0 15px;
+}
+.product-card button {
+    background-color: blue;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 20px;
+    padding: 30px;
+}
+.hero-content {
+    flex: 1;
+    min-width: 0;
+}
+.hero iframe {
+    display: block;
+    width: 20%;
+    height: 400px;
+    border: 5px solid palevioletred;
+    pointer-events: auto;
+}
+.hero {
+    position: relative;
+}
+.hero-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+.hero iframe {
+    position: absolute;
+    z-index: 2;
+    pointer-events: auto;
+    right: 0;
+    bottom: 0;
+}
+.marquee {
+    width: 90%;
+    overflow: hidden;
+    white-space: nowrap;
+}
+.marquee-text {
+    display: inline-block;
+    color: #00bfa5;
+    font-size: 25px;
+    font-weight: bold;
+    animation: scrollText 12s linear infinite;
+
+}
+
+/* SHOPPING BASKET SECTION */
+
+.basket-section {
+    background-color: #ffffff;
+    padding: 30px;
+    margin: 40px auto;
+    width: 85%;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.basket-section h2 {
+    color: #3f7045;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+#basket-items p {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    margin-bottom: 10px;
+    background-color: #f5f8f3;
+    border-radius: 6px;
+}
+
+#basket-items button {
+    background-color: #c94c4c;
+    color: white;
+    border: none;
+    padding: 7px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.basket-section h3 {
+    text-align: right;
+    color: #3f7045;
+    margin-top: 25px;
+}
+
+.basket-section > button {
+    background-color: #c94c4c;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.basket-section button:hover {
+    opacity: 0.85;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+    .basket-section {
+        width: 90%;
+        padding: 15px;
+        box-sizing: border-box;
+    }
+}
+/* FARMING VIDEO SECTION */
+
+.farming-section {
+    background-color: #f1f7ed;
+    padding: 55px 20px;
+    margin-top: 40px;
+    text-align: center;
+    border-radius: 12px;
+}
+
+.farming-intro {
+    max-width: 700px;
+    margin: 0 auto 30px;
+}
+
+.farming-label {
+    color: #4d7c38;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.farming-intro h2 {
+    color: #234d20;
+    font-size: 30px;
+    margin: 12px 0;
+}
+
+.farming-intro p {
+    color: #555;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.farming-video {
+    max-width: 850px;
+    margin: 0 auto;
+    overflow: hidden;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.12);
+    aspect-ratio: 16 / 9;
+}
+
+.farming-video iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    display: block;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+    .farming-section {
+        padding: 35px 15px;
+    }
+
+    .farming-intro h2 {
+        font-size: 24px;
+    }
+
+    .farming-intro p {
+        font-size: 14px;
+    }
+}
+
+/* GREENLEAF WEBSITE HEADER */
+
+.main-header {
+    background-color: #244b35;
+    color: #ffffff;
+    padding: 18px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 18px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+}
+
+/* BRAND AND LOGO */
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand-logo {
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    background-color: #f1ead8;
+    color: #244b35;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.brand-name h1 {
+    font-size: 27px;
+    margin: 0;
+    color: #ffffff;
+    font-family: Georgia, serif;
+    letter-spacing: 1px;
+}
+
+.brand-name p {
+    margin: 3px 0 0;
+    font-size: 11px;
+    color: #e5d7ad;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+/* NAVIGATION LINKS */
+
+.main-navigation {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.main-navigation a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    padding: 8px 0;
+    transition: 0.3s;
+}
+
+.main-navigation a:hover,
+.main-navigation a.active {
+    color: #e5d7ad;
+    border-bottom: 2px solid #e5d7ad;
+}
+
+/* WEBSITE OWNER */
+
+.header-owner {
+    color: #e5d7ad;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+/* MOBILE HEADER */
+
+@media (max-width: 768px) {
+
+    .main-header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .main-navigation {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    .brand {
+        justify-content: center;
+    }
+}
+
+/* HOME PAGE IMPROVEMENTS */
+
+/* Scrolling announcement */
+.marquee {
+    width: 100%;
+    overflow: hidden;
+    margin-bottom: 24px;
+}
+
+.marquee-track {
+    display: flex;
+    width: max-content;
+    animation: greenleafScroll 16s linear infinite;
+}
+
+.marquee-track h3 {
+    color: #e4c477;
+    font-size: 19px;
+    letter-spacing: 5px;
+    white-space: nowrap;
+    padding-right: 65px;
+}
+
+@keyframes greenleafScroll {
+    from {
+        transform: translateX(-50%);
+    }
+    to {
+        transform: translateX(0);
+    }
+}
+
+/* Main heading */
+.hero-content h1 {
+    color: #fff8e8;
+    font-size: clamp(34px, 5vw, 58px);
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-shadow: 0 3px 12px rgba(0, 0, 0, 0.45);
+    margin-bottom: 16px;
+}
+
+/* Motto */
+.hero-motto {
+    color: #ffffff;
+    font-size: 19px;
+    line-height: 1.7;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.55);
+    margin-bottom: 25px;
+}
+
+/* Products button */
+.hero-button {
+    display: inline-block;
+    background: #d9b66f;
+    color: #173c2b;
+    padding: 13px 27px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+
+.hero-button:hover {
+    background: #f0dcae;
+    transform: translateY(-2px);
+}
+
+/* Welcome audio */
+.hero-audio {
+    margin-top: 25px;
+}
+
+.hero-audio h3 {
+    color: #fff8e8;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.hero-audio audio {
+    width: min(100%, 350px);
+}
+
+/* Video: preserve its existing position and dimensions */
+.hero video {
+    max-width: 100%;
+}
+
+/* Mobile adjustments */
+@media (max-width: 600px) {
+    .marquee-track h3 {
+        font-size: 16px;
+        letter-spacing: 3px;
+    }
+
+    .hero-content h1 {
+        font-size: 34px;
+    }
+
+    .hero-motto {
+        font-size: 16px;
+    }
+}
+/* HOME PAGE PICTURE-IN-PICTURE VIDEO */
+
+.hero video {
+    position: absolute;
+    right: 30px;
+    bottom: 20px;
+
+    width: 220px;
+    height: 280px;
+
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+
+/* HOMEPAGE WIDTH CORRECTION */
+
+body:has(.hero) {
+    max-width: 100%;
+    overflow-x: clip;
+}
+
+.hero {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.hero-content {
+    width: 100%;
+    max-width: 800px;
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+.hero video {
+    max-width: calc(100% - 60px);
+}
+
+
+

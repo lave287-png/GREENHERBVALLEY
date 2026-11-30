@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content=" width=device-width, initial-scale=1.0">
+    <title> Products | Green Leaf Community</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- WEBSITE HEADER -->
+<header class="main-header">
+
+    <div class="brand">
+
+        <div class="brand-logo">
+            <svg viewBox="0 0 24 24" width="35" height="35"
+                 fill="none" stroke="currentColor"
+                 stroke-width="1.8" stroke-linecap="round"
+                 stroke-linejoin="round">
+                <path d="M20 4C11 4 5 7 5 14c0 3 2 5 5 5 7 0 10-6 10-15Z"/>
+                <path d="M3 21c4-6 8-9 14-13"/>
+            </svg>
+        </div>
+
+        <div class="brand-name">
+            <h1>Green</h1>
+            <p>HERB VALLEY</p>
+        </div>
+
+    </div>
+
+    <nav class="main-navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="products.html" class="active">Products</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="header-owner">
+        Created by: MUKALAZI ADRINE
+    </div>
+
+</header>
+    
+
+    <section class="products">
+        <h1>OUR PRODUCTS</h1>
+        <h2>Vegetables</h2>
+        <div class="product-grid">
+
+            <div class="product-card">
+            <img src="images/carrots.jpg" alt="Fresh carrots">
+            <h3>Carrots</h3>
+            <p>UGX 5,000/kg</p>
+            <button onclick="addToBasket('Carrots', 5000)">Add to Basket</button>
+            </div>
+
+            <div class="product-card">
+             <img src="Images/tomatoes.jpg" alt="Fresh tomatoes">
+             <h3>Tomatoes</h3>
+             <p>UGX 6,000/kg</p>
+             <button onclick="addToBasket('Tomatoes', 6000)">Add to Basket</button>
+            </div>
+        
+        </div>
+
+        <h2>Fruits</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="Images/bananas.jpg" alt=" Fresh fruits">
+                <h3>Bananas</h3>
+                <p>UGX 10,000/kg</p>
+                <button onclick="addToBasket('Bananas', 10000)">Add to Basket</button>
+            </div>
+
+            <div class="product-card">
+                <img src="Images/mangoes.jpg" alt="Fesh mangoes">
+                <h3>Mangoes</h3>
+                <p>UGX 12,000/kg</p>
+                <button onclick="addToBasket('Mangoes', 12000)">Add to Basket</button>
+            </div>
+        </div>
+
+        <h2>Herbs</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="Images/corianders.jpg" alt=" Fresh corianders">
+                <H3>Coriander</H3>
+                <p>UGX 8,000/kg</p>
+                <button onclick="addToBasket('Coriander', 8000)">Add to Basket</button>
+            </div>
+            <div class="product-card">
+                <img src="Images/rosemary.jpg" alt="Fresh rosemary">
+                <h3>Rosemary</h3>
+                <p>UGX 7,000/kg</p>
+                <button onclick="addToBasket('rosemary', 7000)">Add to Basket</button>
+            </div>
+        </div>
+
+        <h2>Legumes</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="Images/beans.jpg" alt="Fresh beans">
+                <h3>Beans</h3>
+                <p>UGX 4,000/kg</p>
+                <button onclick="addToBasket('beans', 4000)">Add to Basket</button>
+            </div>
+            <div class="product-card">
+                <img src="Images/groundnuts.jpg" alt=" Fresh groundnuts">
+                <h3>Groundnuts</h3>
+                <p>UGX 8,000/kg</p>
+                <button onclick="addToBasket('groundnuts', 8000)">Add to Basket</button>
+            </div>
+        </div>
+
+<!-- Shopping Basket Section -->
+<div class="basket-section">
+
+    <h2>My Shopping Basket</h2>
+
+    <div id="basket-items">
+        <p>Your basket is currently empty.</p>
+    </div>
+
+    <h3>Total: UGX <span id="basket-total">0</span></h3>
+
+    <button onclick="clearBasket()">Clear Basket</button>
+
+</div>
+
+    </section>
+    
+
+    <section class="farming-section">
+
+    <div class="farming-intro">
+        <span class="farming-label">FROM OUR COMMUNITY</span>
+
+        <h2>Growing Together, Naturally.</h2>
+
+        <p>
+            Discover the people, passion and practices
+            behind the fresh produce we bring to your table.
+        </p>
+    </div>
+
+    <div class="farming-video">
+            <iframe width="560" height="315"
+            src="https://www.youtube.com/embed/S7ZaVZpFSMM"
+            title="farming Video" frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope;
+            picture-in-picture; web-share" allowfullscreen>
+           </iframe>
+
+        </div>
+    </section>
+    <footer class="site-footer">
+
+    <!-- Left: Green Herb Valley -->
+    <div class="footer-brand">
+        <h3>GREEN HERB VALLEY</h3>
+    </div>
+
+    <!-- Middle: Social Media and Copyright -->
+    <div class="footer-middle">
+
+        <div class="footer-socials">
+            <a href="YOUR_FACEBOOK_LINK" target="_blank">Facebook</a>
+            <a href="YOUR_INSTAGRAM_LINK" target="_blank">Instagram</a>
+            <a href="YOUR_TIKTOK_LINK" target="_blank">TikTok</a>
+            <a href="YOUR_YOUTUBE_LINK" target="_blank">YouTube</a>
+        </div>
+
+        <p class="copyright">
+            &copy; 2026 Green Herb Valley. All rights reserved.
+        </p>
+
+    </div>
+
+    <!-- Right: Student Registration Number -->
+    <div class="footer-registration">
+        <p>Reg. No:  BAIT / 26D / U / AO946</p>
+    </div>
+
+</footer>
+    <SCript src="script.js"></SCript>
+</body>
+
+</html>

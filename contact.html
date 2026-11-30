@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Green Leaf Community Market</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    <!-- WEBSITE HEADER -->
+<header class="main-header">
+
+    <div class="brand">
+
+        <div class="brand-logo">
+            <svg viewBox="0 0 24 24" width="35" height="35"
+                 fill="none" stroke="currentColor"
+                 stroke-width="1.8" stroke-linecap="round"
+                 stroke-linejoin="round">
+                <path d="M20 4C11 4 5 7 5 14c0 3 2 5 5 5 7 0 10-6 10-15Z"/>
+                <path d="M3 21c4-6 8-9 14-13"/>
+            </svg>
+        </div>
+
+        <div class="brand-name">
+            <h1>Green</h1>
+            <p>HERB VALLEY</p>
+        </div>
+
+    </div>
+
+    <nav class="main-navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="products.html" class="active">Products</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="header-owner">
+        Created by: MUKALAZI ADRINE
+    </div>
+
+</header>
+
+<main class="contact-page">
+
+    <!-- Contact Us Introduction -->
+    <section class="contact-heading">
+        <h1>Contact Us</h1>
+        <p>We'd love to hear from you!</p>
+    </section>
+
+    <!-- Main Contact Section -->
+    <section class="contact-container">
+
+        <!-- Contact Form -->
+        <div class="contact-form-card">
+
+            <div class="contact-form-heading">
+                <h2>Get in Touch</h2>
+                <p>Fill in the form below and we will get back to you as soon as possible.</p>
+            </div>
+
+            <form id="contactForm">
+
+                <div class="contact-form-layout">
+
+                    <!-- Left Column -->
+                    <div class="contact-personal-details">
+
+                        <div class="form-group">
+                            <label for="fullName">Full Name *</label>
+                            <input
+                                type="text"
+                                id="fullName"
+                                name="fullName"
+                                placeholder="Enter your full name"
+                                required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="Enter your email address"
+                                required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea
+                                id="message"
+                                name="message"
+                                rows="5"
+                                placeholder="Type your message here..."
+                                required></textarea>
+                        </div>
+
+                        <div class="contact-buttons">
+                            <button type="submit" class="contact-submit">
+                                Submit
+                            </button>
+
+                            <button type="reset" class="contact-reset">
+                                Reset Form
+                            </button>
+                        </div>
+
+                        <p id="formMessage" class="form-message" aria-live="polite"></p>
+
+                    </div>
+
+                    <!-- Right Column -->
+                    <div class="contact-questions">
+
+                        <div class="question-group">
+                            <p>Do you live in Kampala?</p>
+
+                            <label>
+                                <input type="radio" name="kampala" value="Yes">
+                                Yes
+                            </label>
+
+                            <label>
+                                <input type="radio" name="kampala" value="No">
+                                No
+                            </label>
+                        </div>
+
+                        <div class="question-group">
+                            <p>Would you like to receive our weekly updates?</p>
+
+                            <label>
+                                <input type="radio" name="updates" value="Yes">
+                                Yes
+                            </label>
+
+                            <label>
+                                <input type="radio" name="updates" value="No">
+                                No
+                            </label>
+                        </div>
+
+                        <div class="feedback-note">
+                            <p>Your feedback helps us serve you better!</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <!-- Contact Information and Animated Telephone -->
+    <section class="contact-information">
+
+        <div class="contact-info-text">
+            <h2>Contact Green Herb Valley</h2>
+
+            <p>
+                Have a question, suggestion or something to share?
+                We would be happy to hear from you.
+            </p>
+
+            <h3>We are just a call away!</h3>
+
+            <p class="contact-call-note">
+                Reach out to us and let's keep in touch.
+            </p>
+        </div>
+
+        <!-- Animated Office Telephone -->
+        <div class="telephone-area">
+
+            <div class="ring-lines">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <div class="office-phone">
+
+                <!-- Telephone Handset -->
+                <div class="phone-handset">
+                    <div class="handset-ear"></div>
+                    <div class="handset-middle"></div>
+                    <div class="handset-mouth"></div>
+                </div>
+
+                <!-- Telephone Base -->
+                <div class="phone-base">
+
+                    <div class="phone-screen">
+                        CALLING...
+                    </div>
+
+                    <div class="phone-keypad">
+                        <span>1</span>
+                        <span>2</span>
+                        <span>3</span>
+                        <span>4</span>
+                        <span>5</span>
+                        <span>6</span>
+                        <span>7</span>
+                        <span>8</span>
+                        <span>9</span>
+                        <span>*</span>
+                        <span>0</span>
+                        <span>#</span>
+                    </div>
+
+                </div>
+
+                <!-- Telephone Cord -->
+                <div class="phone-cord"></div>
+
+            </div>
+
+            <p class="ringing-caption">Ring! Ring! We're listening!</p>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<footer class="site-footer">
+
+    <!-- Left: Green Herb Valley -->
+    <div class="footer-brand">
+        <h3>GREEN HERB VALLEY</h3>
+    </div>
+
+    <!-- Middle: Social Media and Copyright -->
+    <div class="footer-middle">
+
+        <div class="footer-socials">
+            <a href="YOUR_FACEBOOK_LINK" target="_blank">Facebook</a>
+            <a href="YOUR_INSTAGRAM_LINK" target="_blank">Instagram</a>
+            <a href="YOUR_TIKTOK_LINK" target="_blank">TikTok</a>
+            <a href="YOUR_YOUTUBE_LINK" target="_blank">YouTube</a>
+        </div>
+
+        <p class="copyright">
+            &copy; 2026 Green Herb Valley. All rights reserved.
+        </p>
+
+    </div>
+
+    <!-- Right: Student Registration Number -->
+    <div class="footer-registration">
+        <p>Reg. No:  BAIT / 26D / U / AO946</p>
+    </div>
+
+</footer>
+
+
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
